@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  
+  <title>Contact form</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&family=Karla:ital,wght@0,200..800;1,200..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <div class="success-container">
+      <div class="success-header">
+        <img src="images/icon-success-check.svg" alt="success checkmark">
+        <h3>Message Sent!</h3>
+      </div>
+      <p>Thanks for completing the form. We'll be in touch soon!</p>
+    </div>
+
+    <div class="main-container">
+      <header>
+        <h1>Contact Us</h1>
+      </header>
+      <form onsubmit="
+            submitForm(event)
+            ">
+        <div class="name-container">
+          <div class="input-container">
+            <label for="first-name">First Name <span class="required-icon">*</span></label>
+            <input type="text" name="first-name" class="first-name" id="first-name" autocomplete="off">
+            <p class="first-name-error error">This field is required</p>
+          </div>
+        
+          <div class="input-container">
+            <label for="last-name">Last Name <span class="required-icon">*</span></label>
+            <input type="text" name="last-name" id="last-name" class="last-name" autocomplete="off">
+            <p class="last-name-error error">This field is required</p>
+          </div>
+        </div>
+
+        <div class="email-container">
+          <div class="input-container">
+            <label for="email">Email Address <span class="required-icon">*</span></label>
+            <input type="email" name="email" id="email" class="email" autocomplete="off">
+            <p class="email-error error">Please enter a valid email</p>
+          </div>
+        </div>
+
+        <div class="query-container input-container">
+          <label for="query-type">Query Type <span class="required-icon">*</span></label>
+
+            <div class="radio-container">
+              <div class="radio-option">
+              <input type="radio" name="query-type" id="general-enquiry" class="radio" value="General Enquiry" autocomplete="off">
+              <label for="general-enquiry">General Enquiry</label>
+            </div>
+
+            <div class="radio-option">
+              <input type="radio" name="query-type" id="support-request" class="radio" value="Support Request" autocomplete="off">
+              <label for="support-request">Support Request</label>
+            </div>
+            
+          </div>
+          <p class="query-error error">Please select a query type</p>
+        </div>
+
+        <div class="message-container">
+          <div class="input-container">
+            <label for="message">Message <span class="required-icon">*</span></label>
+            <textarea name="message" id="message" rows="3" class="message-box"></textarea>
+            <p class="message-error error">This field is required</p>
+          </div>
+        </div>
+
+        <div class="checkbox-container">
+          <div class="checkbox-item"> 
+            <input type="checkbox" name="consent" id="consent" class="checkbox" autocomplete="off">
+            <label for="consent">I consent to being contacted by the team <span class="required-icon">*</span></label>
+          </div>
+          <p class="checkbox-error error">To submit this form, please consent to being contacted</p>
+        </div>
+
+        <div class="button-container">
+          <button type="submit" class="submit-button">
+            Sumbit
+          </button>
+        </div>
+      </form>
+    </div>
+
+    <div class="attribution">
+      <p>
+        Challenge by 
+        <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+      Coded by 
+        <a href="https://github.com/antre01">Antoni</a>.
+      </p>
+    </div>
+
+  
+
+  <script src="script.js"></script>
+</body>
+</html>
